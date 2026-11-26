@@ -1,0 +1,901 @@
+batch_id,test_type,result_value,unit,lower_spec_limit,upper_spec_limit,quality_status
+BATCH0001,pH,4.17,pH,3.8,4.6,Pass
+BATCH0001,brix,18.25,degrees Brix,18.0,30.0,Pass
+BATCH0001,moisture,62.34,%,55.0,80.0,Pass
+BATCH0002,pH,4.46,pH,3.8,4.6,Pass
+BATCH0002,brix,17.67,degrees Brix,18.0,30.0,Review
+BATCH0002,moisture,64.17,%,55.0,80.0,Pass
+BATCH0003,pH,4.16,pH,3.8,4.6,Pass
+BATCH0003,brix,29.23,degrees Brix,18.0,30.0,Pass
+BATCH0003,moisture,71.84,%,55.0,80.0,Pass
+BATCH0004,pH,4.13,pH,3.8,4.6,Pass
+BATCH0004,brix,27.91,degrees Brix,18.0,30.0,Pass
+BATCH0004,moisture,64.3,%,55.0,80.0,Pass
+BATCH0005,pH,4.47,pH,3.8,4.6,Pass
+BATCH0005,brix,19.92,degrees Brix,18.0,30.0,Pass
+BATCH0005,moisture,73.37,%,55.0,80.0,Pass
+BATCH0006,pH,4.16,pH,3.8,4.6,Pass
+BATCH0006,brix,20.91,degrees Brix,18.0,30.0,Pass
+BATCH0006,moisture,66.91,%,55.0,80.0,Pass
+BATCH0007,pH,4.31,pH,3.8,4.6,Pass
+BATCH0007,brix,22.52,degrees Brix,18.0,30.0,Pass
+BATCH0007,moisture,70.77,%,55.0,80.0,Pass
+BATCH0008,pH,4.12,pH,3.8,4.6,Pass
+BATCH0008,brix,25.86,degrees Brix,18.0,30.0,Pass
+BATCH0008,moisture,70.21,%,55.0,80.0,Pass
+BATCH0009,pH,4.24,pH,3.8,4.6,Pass
+BATCH0009,brix,22.68,degrees Brix,18.0,30.0,Pass
+BATCH0009,moisture,68.76,%,55.0,80.0,Pass
+BATCH0010,pH,4.37,pH,3.8,4.6,Pass
+BATCH0010,brix,30.19,degrees Brix,18.0,30.0,Review
+BATCH0010,moisture,72.7,%,55.0,80.0,Pass
+BATCH0011,pH,4.46,pH,3.8,4.6,Pass
+BATCH0011,brix,33.27,degrees Brix,18.0,30.0,Review
+BATCH0011,moisture,70.58,%,55.0,80.0,Pass
+BATCH0012,pH,4.36,pH,3.8,4.6,Pass
+BATCH0012,brix,26.11,degrees Brix,18.0,30.0,Pass
+BATCH0012,moisture,62.96,%,55.0,80.0,Pass
+BATCH0013,pH,4.15,pH,3.8,4.6,Pass
+BATCH0013,brix,22.48,degrees Brix,18.0,30.0,Pass
+BATCH0013,moisture,71.24,%,55.0,80.0,Pass
+BATCH0014,pH,4.21,pH,3.8,4.6,Pass
+BATCH0014,brix,24.41,degrees Brix,18.0,30.0,Pass
+BATCH0014,moisture,73.44,%,55.0,80.0,Pass
+BATCH0015,pH,4.44,pH,3.8,4.6,Pass
+BATCH0015,brix,23.51,degrees Brix,18.0,30.0,Pass
+BATCH0015,moisture,64.65,%,55.0,80.0,Pass
+BATCH0016,pH,4.5,pH,3.8,4.6,Pass
+BATCH0016,brix,26.32,degrees Brix,18.0,30.0,Pass
+BATCH0016,moisture,59.97,%,55.0,80.0,Pass
+BATCH0017,pH,4.18,pH,3.8,4.6,Pass
+BATCH0017,brix,24.5,degrees Brix,18.0,30.0,Pass
+BATCH0017,moisture,71.89,%,55.0,80.0,Pass
+BATCH0018,pH,4.45,pH,3.8,4.6,Pass
+BATCH0018,brix,24.85,degrees Brix,18.0,30.0,Pass
+BATCH0018,moisture,70.93,%,55.0,80.0,Pass
+BATCH0019,pH,4.26,pH,3.8,4.6,Pass
+BATCH0019,brix,21.98,degrees Brix,18.0,30.0,Pass
+BATCH0019,moisture,66.69,%,55.0,80.0,Pass
+BATCH0020,pH,4.25,pH,3.8,4.6,Pass
+BATCH0020,brix,23.9,degrees Brix,18.0,30.0,Pass
+BATCH0020,moisture,58.57,%,55.0,80.0,Pass
+BATCH0021,pH,4.16,pH,3.8,4.6,Pass
+BATCH0021,brix,24.17,degrees Brix,18.0,30.0,Pass
+BATCH0021,moisture,66.59,%,55.0,80.0,Pass
+BATCH0022,pH,4.2,pH,3.8,4.6,Pass
+BATCH0022,brix,25.46,degrees Brix,18.0,30.0,Pass
+BATCH0022,moisture,62.61,%,55.0,80.0,Pass
+BATCH0023,pH,3.89,pH,3.8,4.6,Pass
+BATCH0023,brix,22.96,degrees Brix,18.0,30.0,Pass
+BATCH0023,moisture,71.82,%,55.0,80.0,Pass
+BATCH0024,pH,4.62,pH,3.8,4.6,Review
+BATCH0024,brix,26.35,degrees Brix,18.0,30.0,Pass
+BATCH0024,moisture,60.66,%,55.0,80.0,Pass
+BATCH0025,pH,4.2,pH,3.8,4.6,Pass
+BATCH0025,brix,24.77,degrees Brix,18.0,30.0,Pass
+BATCH0025,moisture,68.89,%,55.0,80.0,Pass
+BATCH0026,pH,4.37,pH,3.8,4.6,Pass
+BATCH0026,brix,21.25,degrees Brix,18.0,30.0,Pass
+BATCH0026,moisture,68.32,%,55.0,80.0,Pass
+BATCH0027,pH,4.34,pH,3.8,4.6,Pass
+BATCH0027,brix,26.48,degrees Brix,18.0,30.0,Pass
+BATCH0027,moisture,63.97,%,55.0,80.0,Pass
+BATCH0028,pH,4.17,pH,3.8,4.6,Pass
+BATCH0028,brix,15.89,degrees Brix,18.0,30.0,Review
+BATCH0028,moisture,64.89,%,55.0,80.0,Pass
+BATCH0029,pH,4.13,pH,3.8,4.6,Pass
+BATCH0029,brix,20.94,degrees Brix,18.0,30.0,Pass
+BATCH0029,moisture,68.83,%,55.0,80.0,Pass
+BATCH0030,pH,4.24,pH,3.8,4.6,Pass
+BATCH0030,brix,17.22,degrees Brix,18.0,30.0,Review
+BATCH0030,moisture,69.08,%,55.0,80.0,Pass
+BATCH0031,pH,4.05,pH,3.8,4.6,Pass
+BATCH0031,brix,25.46,degrees Brix,18.0,30.0,Pass
+BATCH0031,moisture,61.59,%,55.0,80.0,Pass
+BATCH0032,pH,4.26,pH,3.8,4.6,Pass
+BATCH0032,brix,23.15,degrees Brix,18.0,30.0,Pass
+BATCH0032,moisture,69.52,%,55.0,80.0,Pass
+BATCH0033,pH,4.28,pH,3.8,4.6,Pass
+BATCH0033,brix,23.23,degrees Brix,18.0,30.0,Pass
+BATCH0033,moisture,60.32,%,55.0,80.0,Pass
+BATCH0034,pH,3.93,pH,3.8,4.6,Pass
+BATCH0034,brix,22.25,degrees Brix,18.0,30.0,Pass
+BATCH0034,moisture,67.96,%,55.0,80.0,Pass
+BATCH0035,pH,4.12,pH,3.8,4.6,Pass
+BATCH0035,brix,25.88,degrees Brix,18.0,30.0,Pass
+BATCH0035,moisture,66.6,%,55.0,80.0,Pass
+BATCH0036,pH,4.04,pH,3.8,4.6,Pass
+BATCH0036,brix,23.17,degrees Brix,18.0,30.0,Pass
+BATCH0036,moisture,69.13,%,55.0,80.0,Pass
+BATCH0037,pH,4.32,pH,3.8,4.6,Pass
+BATCH0037,brix,29.64,degrees Brix,18.0,30.0,Pass
+BATCH0037,moisture,64.66,%,55.0,80.0,Pass
+BATCH0038,pH,4.23,pH,3.8,4.6,Pass
+BATCH0038,brix,25.28,degrees Brix,18.0,30.0,Pass
+BATCH0038,moisture,67.88,%,55.0,80.0,Pass
+BATCH0039,pH,4.14,pH,3.8,4.6,Pass
+BATCH0039,brix,19.35,degrees Brix,18.0,30.0,Pass
+BATCH0039,moisture,65.45,%,55.0,80.0,Pass
+BATCH0040,pH,4.01,pH,3.8,4.6,Pass
+BATCH0040,brix,18.82,degrees Brix,18.0,30.0,Pass
+BATCH0040,moisture,64.02,%,55.0,80.0,Pass
+BATCH0041,pH,4.02,pH,3.8,4.6,Pass
+BATCH0041,brix,25.75,degrees Brix,18.0,30.0,Pass
+BATCH0041,moisture,71.01,%,55.0,80.0,Pass
+BATCH0042,pH,4.05,pH,3.8,4.6,Pass
+BATCH0042,brix,23.22,degrees Brix,18.0,30.0,Pass
+BATCH0042,moisture,58.71,%,55.0,80.0,Pass
+BATCH0043,pH,4.14,pH,3.8,4.6,Pass
+BATCH0043,brix,25.2,degrees Brix,18.0,30.0,Pass
+BATCH0043,moisture,72.12,%,55.0,80.0,Pass
+BATCH0044,pH,4.09,pH,3.8,4.6,Pass
+BATCH0044,brix,27.16,degrees Brix,18.0,30.0,Pass
+BATCH0044,moisture,60.42,%,55.0,80.0,Pass
+BATCH0045,pH,3.98,pH,3.8,4.6,Pass
+BATCH0045,brix,26.13,degrees Brix,18.0,30.0,Pass
+BATCH0045,moisture,76.36,%,55.0,80.0,Pass
+BATCH0046,pH,4.36,pH,3.8,4.6,Pass
+BATCH0046,brix,23.88,degrees Brix,18.0,30.0,Pass
+BATCH0046,moisture,57.02,%,55.0,80.0,Pass
+BATCH0047,pH,3.81,pH,3.8,4.6,Pass
+BATCH0047,brix,24.39,degrees Brix,18.0,30.0,Pass
+BATCH0047,moisture,66.21,%,55.0,80.0,Pass
+BATCH0048,pH,4.01,pH,3.8,4.6,Pass
+BATCH0048,brix,24.2,degrees Brix,18.0,30.0,Pass
+BATCH0048,moisture,68.58,%,55.0,80.0,Pass
+BATCH0049,pH,4.46,pH,3.8,4.6,Pass
+BATCH0049,brix,24.41,degrees Brix,18.0,30.0,Pass
+BATCH0049,moisture,74.14,%,55.0,80.0,Pass
+BATCH0050,pH,4.25,pH,3.8,4.6,Pass
+BATCH0050,brix,23.65,degrees Brix,18.0,30.0,Pass
+BATCH0050,moisture,73.32,%,55.0,80.0,Pass
+BATCH0051,pH,4.03,pH,3.8,4.6,Pass
+BATCH0051,brix,32.44,degrees Brix,18.0,30.0,Review
+BATCH0051,moisture,69.88,%,55.0,80.0,Pass
+BATCH0052,pH,4.33,pH,3.8,4.6,Pass
+BATCH0052,brix,25.58,degrees Brix,18.0,30.0,Pass
+BATCH0052,moisture,77.39,%,55.0,80.0,Pass
+BATCH0053,pH,4.42,pH,3.8,4.6,Pass
+BATCH0053,brix,19.18,degrees Brix,18.0,30.0,Pass
+BATCH0053,moisture,75.02,%,55.0,80.0,Pass
+BATCH0054,pH,4.18,pH,3.8,4.6,Pass
+BATCH0054,brix,24.32,degrees Brix,18.0,30.0,Pass
+BATCH0054,moisture,61.6,%,55.0,80.0,Pass
+BATCH0055,pH,4.37,pH,3.8,4.6,Pass
+BATCH0055,brix,22.05,degrees Brix,18.0,30.0,Pass
+BATCH0055,moisture,68.5,%,55.0,80.0,Pass
+BATCH0056,pH,4.19,pH,3.8,4.6,Pass
+BATCH0056,brix,29.78,degrees Brix,18.0,30.0,Pass
+BATCH0056,moisture,77.91,%,55.0,80.0,Pass
+BATCH0057,pH,4.26,pH,3.8,4.6,Pass
+BATCH0057,brix,24.19,degrees Brix,18.0,30.0,Pass
+BATCH0057,moisture,66.13,%,55.0,80.0,Pass
+BATCH0058,pH,4.49,pH,3.8,4.6,Pass
+BATCH0058,brix,23.01,degrees Brix,18.0,30.0,Pass
+BATCH0058,moisture,65.89,%,55.0,80.0,Pass
+BATCH0059,pH,4.47,pH,3.8,4.6,Pass
+BATCH0059,brix,22.39,degrees Brix,18.0,30.0,Pass
+BATCH0059,moisture,67.81,%,55.0,80.0,Pass
+BATCH0060,pH,3.9,pH,3.8,4.6,Pass
+BATCH0060,brix,26.11,degrees Brix,18.0,30.0,Pass
+BATCH0060,moisture,77.7,%,55.0,80.0,Pass
+BATCH0061,pH,4.41,pH,3.8,4.6,Pass
+BATCH0061,brix,28.39,degrees Brix,18.0,30.0,Pass
+BATCH0061,moisture,63.77,%,55.0,80.0,Pass
+BATCH0062,pH,4.3,pH,3.8,4.6,Pass
+BATCH0062,brix,21.17,degrees Brix,18.0,30.0,Pass
+BATCH0062,moisture,66.86,%,55.0,80.0,Pass
+BATCH0063,pH,4.42,pH,3.8,4.6,Pass
+BATCH0063,brix,24.31,degrees Brix,18.0,30.0,Pass
+BATCH0063,moisture,60.94,%,55.0,80.0,Pass
+BATCH0064,pH,3.96,pH,3.8,4.6,Pass
+BATCH0064,brix,19.86,degrees Brix,18.0,30.0,Pass
+BATCH0064,moisture,70.46,%,55.0,80.0,Pass
+BATCH0065,pH,4.7,pH,3.8,4.6,Review
+BATCH0065,brix,28.09,degrees Brix,18.0,30.0,Pass
+BATCH0065,moisture,58.52,%,55.0,80.0,Pass
+BATCH0066,pH,4.56,pH,3.8,4.6,Pass
+BATCH0066,brix,26.81,degrees Brix,18.0,30.0,Pass
+BATCH0066,moisture,60.27,%,55.0,80.0,Pass
+BATCH0067,pH,4.18,pH,3.8,4.6,Pass
+BATCH0067,brix,27.29,degrees Brix,18.0,30.0,Pass
+BATCH0067,moisture,70.75,%,55.0,80.0,Pass
+BATCH0068,pH,3.96,pH,3.8,4.6,Pass
+BATCH0068,brix,25.83,degrees Brix,18.0,30.0,Pass
+BATCH0068,moisture,57.31,%,55.0,80.0,Pass
+BATCH0069,pH,4.2,pH,3.8,4.6,Pass
+BATCH0069,brix,27.41,degrees Brix,18.0,30.0,Pass
+BATCH0069,moisture,68.09,%,55.0,80.0,Pass
+BATCH0070,pH,4.14,pH,3.8,4.6,Pass
+BATCH0070,brix,26.67,degrees Brix,18.0,30.0,Pass
+BATCH0070,moisture,72.87,%,55.0,80.0,Pass
+BATCH0071,pH,4.54,pH,3.8,4.6,Pass
+BATCH0071,brix,26.62,degrees Brix,18.0,30.0,Pass
+BATCH0071,moisture,73.41,%,55.0,80.0,Pass
+BATCH0072,pH,4.41,pH,3.8,4.6,Pass
+BATCH0072,brix,24.8,degrees Brix,18.0,30.0,Pass
+BATCH0072,moisture,68.45,%,55.0,80.0,Pass
+BATCH0073,pH,4.2,pH,3.8,4.6,Pass
+BATCH0073,brix,20.36,degrees Brix,18.0,30.0,Pass
+BATCH0073,moisture,63.22,%,55.0,80.0,Pass
+BATCH0074,pH,4.19,pH,3.8,4.6,Pass
+BATCH0074,brix,24.72,degrees Brix,18.0,30.0,Pass
+BATCH0074,moisture,75.2,%,55.0,80.0,Pass
+BATCH0075,pH,4.24,pH,3.8,4.6,Pass
+BATCH0075,brix,27.01,degrees Brix,18.0,30.0,Pass
+BATCH0075,moisture,73.4,%,55.0,80.0,Pass
+BATCH0076,pH,4.2,pH,3.8,4.6,Pass
+BATCH0076,brix,25.78,degrees Brix,18.0,30.0,Pass
+BATCH0076,moisture,66.78,%,55.0,80.0,Pass
+BATCH0077,pH,4.54,pH,3.8,4.6,Pass
+BATCH0077,brix,25.91,degrees Brix,18.0,30.0,Pass
+BATCH0077,moisture,62.05,%,55.0,80.0,Pass
+BATCH0078,pH,4.29,pH,3.8,4.6,Pass
+BATCH0078,brix,28.94,degrees Brix,18.0,30.0,Pass
+BATCH0078,moisture,67.09,%,55.0,80.0,Pass
+BATCH0079,pH,4.35,pH,3.8,4.6,Pass
+BATCH0079,brix,25.64,degrees Brix,18.0,30.0,Pass
+BATCH0079,moisture,62.82,%,55.0,80.0,Pass
+BATCH0080,pH,4.36,pH,3.8,4.6,Pass
+BATCH0080,brix,19.82,degrees Brix,18.0,30.0,Pass
+BATCH0080,moisture,64.87,%,55.0,80.0,Pass
+BATCH0081,pH,4.49,pH,3.8,4.6,Pass
+BATCH0081,brix,25.07,degrees Brix,18.0,30.0,Pass
+BATCH0081,moisture,66.48,%,55.0,80.0,Pass
+BATCH0082,pH,4.35,pH,3.8,4.6,Pass
+BATCH0082,brix,23.82,degrees Brix,18.0,30.0,Pass
+BATCH0082,moisture,68.06,%,55.0,80.0,Pass
+BATCH0083,pH,4.39,pH,3.8,4.6,Pass
+BATCH0083,brix,21.82,degrees Brix,18.0,30.0,Pass
+BATCH0083,moisture,68.2,%,55.0,80.0,Pass
+BATCH0084,pH,4.18,pH,3.8,4.6,Pass
+BATCH0084,brix,19.24,degrees Brix,18.0,30.0,Pass
+BATCH0084,moisture,63.4,%,55.0,80.0,Pass
+BATCH0085,pH,4.6,pH,3.8,4.6,Pass
+BATCH0085,brix,25.15,degrees Brix,18.0,30.0,Pass
+BATCH0085,moisture,61.38,%,55.0,80.0,Pass
+BATCH0086,pH,3.91,pH,3.8,4.6,Pass
+BATCH0086,brix,23.66,degrees Brix,18.0,30.0,Pass
+BATCH0086,moisture,75.81,%,55.0,80.0,Pass
+BATCH0087,pH,4.21,pH,3.8,4.6,Pass
+BATCH0087,brix,27.92,degrees Brix,18.0,30.0,Pass
+BATCH0087,moisture,69.76,%,55.0,80.0,Pass
+BATCH0088,pH,4.35,pH,3.8,4.6,Pass
+BATCH0088,brix,19.99,degrees Brix,18.0,30.0,Pass
+BATCH0088,moisture,72.69,%,55.0,80.0,Pass
+BATCH0089,pH,4.18,pH,3.8,4.6,Pass
+BATCH0089,brix,26.59,degrees Brix,18.0,30.0,Pass
+BATCH0089,moisture,63.93,%,55.0,80.0,Pass
+BATCH0090,pH,4.29,pH,3.8,4.6,Pass
+BATCH0090,brix,25.06,degrees Brix,18.0,30.0,Pass
+BATCH0090,moisture,67.23,%,55.0,80.0,Pass
+BATCH0091,pH,4.34,pH,3.8,4.6,Pass
+BATCH0091,brix,23.2,degrees Brix,18.0,30.0,Pass
+BATCH0091,moisture,64.75,%,55.0,80.0,Pass
+BATCH0092,pH,4.6,pH,3.8,4.6,Review
+BATCH0092,brix,27.15,degrees Brix,18.0,30.0,Pass
+BATCH0092,moisture,64.2,%,55.0,80.0,Pass
+BATCH0093,pH,4.38,pH,3.8,4.6,Pass
+BATCH0093,brix,21.77,degrees Brix,18.0,30.0,Pass
+BATCH0093,moisture,62.08,%,55.0,80.0,Pass
+BATCH0094,pH,4.48,pH,3.8,4.6,Pass
+BATCH0094,brix,18.89,degrees Brix,18.0,30.0,Pass
+BATCH0094,moisture,72.63,%,55.0,80.0,Pass
+BATCH0095,pH,4.19,pH,3.8,4.6,Pass
+BATCH0095,brix,23.37,degrees Brix,18.0,30.0,Pass
+BATCH0095,moisture,70.05,%,55.0,80.0,Pass
+BATCH0096,pH,4.38,pH,3.8,4.6,Pass
+BATCH0096,brix,21.52,degrees Brix,18.0,30.0,Pass
+BATCH0096,moisture,71.59,%,55.0,80.0,Pass
+BATCH0097,pH,4.27,pH,3.8,4.6,Pass
+BATCH0097,brix,20.23,degrees Brix,18.0,30.0,Pass
+BATCH0097,moisture,67.15,%,55.0,80.0,Pass
+BATCH0098,pH,4.55,pH,3.8,4.6,Pass
+BATCH0098,brix,29.03,degrees Brix,18.0,30.0,Pass
+BATCH0098,moisture,71.59,%,55.0,80.0,Pass
+BATCH0099,pH,3.99,pH,3.8,4.6,Pass
+BATCH0099,brix,25.47,degrees Brix,18.0,30.0,Pass
+BATCH0099,moisture,72.25,%,55.0,80.0,Pass
+BATCH0100,pH,4.41,pH,3.8,4.6,Pass
+BATCH0100,brix,26.35,degrees Brix,18.0,30.0,Pass
+BATCH0100,moisture,69.82,%,55.0,80.0,Pass
+BATCH0101,pH,4.23,pH,3.8,4.6,Pass
+BATCH0101,brix,22.17,degrees Brix,18.0,30.0,Pass
+BATCH0101,moisture,58.51,%,55.0,80.0,Pass
+BATCH0102,pH,4.32,pH,3.8,4.6,Pass
+BATCH0102,brix,24.56,degrees Brix,18.0,30.0,Pass
+BATCH0102,moisture,70.79,%,55.0,80.0,Pass
+BATCH0103,pH,3.96,pH,3.8,4.6,Pass
+BATCH0103,brix,25.94,degrees Brix,18.0,30.0,Pass
+BATCH0103,moisture,78.27,%,55.0,80.0,Pass
+BATCH0104,pH,4.27,pH,3.8,4.6,Pass
+BATCH0104,brix,23.82,degrees Brix,18.0,30.0,Pass
+BATCH0104,moisture,69.55,%,55.0,80.0,Pass
+BATCH0105,pH,4.7,pH,3.8,4.6,Review
+BATCH0105,brix,20.93,degrees Brix,18.0,30.0,Pass
+BATCH0105,moisture,69.02,%,55.0,80.0,Pass
+BATCH0106,pH,4.07,pH,3.8,4.6,Pass
+BATCH0106,brix,22.36,degrees Brix,18.0,30.0,Pass
+BATCH0106,moisture,67.75,%,55.0,80.0,Pass
+BATCH0107,pH,4.55,pH,3.8,4.6,Pass
+BATCH0107,brix,29.4,degrees Brix,18.0,30.0,Pass
+BATCH0107,moisture,70.24,%,55.0,80.0,Pass
+BATCH0108,pH,4.17,pH,3.8,4.6,Pass
+BATCH0108,brix,31.48,degrees Brix,18.0,30.0,Review
+BATCH0108,moisture,65.86,%,55.0,80.0,Pass
+BATCH0109,pH,4.12,pH,3.8,4.6,Pass
+BATCH0109,brix,18.68,degrees Brix,18.0,30.0,Pass
+BATCH0109,moisture,74.98,%,55.0,80.0,Pass
+BATCH0110,pH,4.46,pH,3.8,4.6,Pass
+BATCH0110,brix,31.25,degrees Brix,18.0,30.0,Review
+BATCH0110,moisture,61.05,%,55.0,80.0,Pass
+BATCH0111,pH,4.57,pH,3.8,4.6,Pass
+BATCH0111,brix,24.21,degrees Brix,18.0,30.0,Pass
+BATCH0111,moisture,72.03,%,55.0,80.0,Pass
+BATCH0112,pH,3.89,pH,3.8,4.6,Pass
+BATCH0112,brix,28.4,degrees Brix,18.0,30.0,Pass
+BATCH0112,moisture,71.93,%,55.0,80.0,Pass
+BATCH0113,pH,4.24,pH,3.8,4.6,Pass
+BATCH0113,brix,25.94,degrees Brix,18.0,30.0,Pass
+BATCH0113,moisture,64.17,%,55.0,80.0,Pass
+BATCH0114,pH,4.12,pH,3.8,4.6,Pass
+BATCH0114,brix,22.61,degrees Brix,18.0,30.0,Pass
+BATCH0114,moisture,58.74,%,55.0,80.0,Pass
+BATCH0115,pH,4.44,pH,3.8,4.6,Pass
+BATCH0115,brix,27.57,degrees Brix,18.0,30.0,Pass
+BATCH0115,moisture,64.49,%,55.0,80.0,Pass
+BATCH0116,pH,4.33,pH,3.8,4.6,Pass
+BATCH0116,brix,23.2,degrees Brix,18.0,30.0,Pass
+BATCH0116,moisture,69.64,%,55.0,80.0,Pass
+BATCH0117,pH,4.11,pH,3.8,4.6,Pass
+BATCH0117,brix,21.35,degrees Brix,18.0,30.0,Pass
+BATCH0117,moisture,73.26,%,55.0,80.0,Pass
+BATCH0118,pH,4.24,pH,3.8,4.6,Pass
+BATCH0118,brix,30.07,degrees Brix,18.0,30.0,Review
+BATCH0118,moisture,68.23,%,55.0,80.0,Pass
+BATCH0119,pH,4.05,pH,3.8,4.6,Pass
+BATCH0119,brix,27.68,degrees Brix,18.0,30.0,Pass
+BATCH0119,moisture,71.15,%,55.0,80.0,Pass
+BATCH0120,pH,4.41,pH,3.8,4.6,Pass
+BATCH0120,brix,27.57,degrees Brix,18.0,30.0,Pass
+BATCH0120,moisture,64.74,%,55.0,80.0,Pass
+BATCH0121,pH,4.22,pH,3.8,4.6,Pass
+BATCH0121,brix,23.49,degrees Brix,18.0,30.0,Pass
+BATCH0121,moisture,61.55,%,55.0,80.0,Pass
+BATCH0122,pH,4.19,pH,3.8,4.6,Pass
+BATCH0122,brix,28.01,degrees Brix,18.0,30.0,Pass
+BATCH0122,moisture,69.19,%,55.0,80.0,Pass
+BATCH0123,pH,3.95,pH,3.8,4.6,Pass
+BATCH0123,brix,19.33,degrees Brix,18.0,30.0,Pass
+BATCH0123,moisture,76.32,%,55.0,80.0,Pass
+BATCH0124,pH,4.23,pH,3.8,4.6,Pass
+BATCH0124,brix,22.06,degrees Brix,18.0,30.0,Pass
+BATCH0124,moisture,66.63,%,55.0,80.0,Pass
+BATCH0125,pH,3.92,pH,3.8,4.6,Pass
+BATCH0125,brix,28.27,degrees Brix,18.0,30.0,Pass
+BATCH0125,moisture,66.03,%,55.0,80.0,Pass
+BATCH0126,pH,4.55,pH,3.8,4.6,Pass
+BATCH0126,brix,24.15,degrees Brix,18.0,30.0,Pass
+BATCH0126,moisture,75.15,%,55.0,80.0,Pass
+BATCH0127,pH,4.31,pH,3.8,4.6,Pass
+BATCH0127,brix,26.56,degrees Brix,18.0,30.0,Pass
+BATCH0127,moisture,71.6,%,55.0,80.0,Pass
+BATCH0128,pH,4.39,pH,3.8,4.6,Pass
+BATCH0128,brix,25.04,degrees Brix,18.0,30.0,Pass
+BATCH0128,moisture,66.84,%,55.0,80.0,Pass
+BATCH0129,pH,4.67,pH,3.8,4.6,Review
+BATCH0129,brix,21.28,degrees Brix,18.0,30.0,Pass
+BATCH0129,moisture,68.02,%,55.0,80.0,Pass
+BATCH0130,pH,4.25,pH,3.8,4.6,Pass
+BATCH0130,brix,25.21,degrees Brix,18.0,30.0,Pass
+BATCH0130,moisture,65.85,%,55.0,80.0,Pass
+BATCH0131,pH,4.32,pH,3.8,4.6,Pass
+BATCH0131,brix,23.49,degrees Brix,18.0,30.0,Pass
+BATCH0131,moisture,60.09,%,55.0,80.0,Pass
+BATCH0132,pH,4.25,pH,3.8,4.6,Pass
+BATCH0132,brix,20.7,degrees Brix,18.0,30.0,Pass
+BATCH0132,moisture,59.33,%,55.0,80.0,Pass
+BATCH0133,pH,4.28,pH,3.8,4.6,Pass
+BATCH0133,brix,25.46,degrees Brix,18.0,30.0,Pass
+BATCH0133,moisture,70.63,%,55.0,80.0,Pass
+BATCH0134,pH,4.37,pH,3.8,4.6,Pass
+BATCH0134,brix,18.2,degrees Brix,18.0,30.0,Pass
+BATCH0134,moisture,61.19,%,55.0,80.0,Pass
+BATCH0135,pH,4.68,pH,3.8,4.6,Review
+BATCH0135,brix,20.86,degrees Brix,18.0,30.0,Pass
+BATCH0135,moisture,71.05,%,55.0,80.0,Pass
+BATCH0136,pH,4.1,pH,3.8,4.6,Pass
+BATCH0136,brix,24.24,degrees Brix,18.0,30.0,Pass
+BATCH0136,moisture,64.83,%,55.0,80.0,Pass
+BATCH0137,pH,4.37,pH,3.8,4.6,Pass
+BATCH0137,brix,24.41,degrees Brix,18.0,30.0,Pass
+BATCH0137,moisture,65.76,%,55.0,80.0,Pass
+BATCH0138,pH,4.02,pH,3.8,4.6,Pass
+BATCH0138,brix,24.8,degrees Brix,18.0,30.0,Pass
+BATCH0138,moisture,61.94,%,55.0,80.0,Pass
+BATCH0139,pH,4.34,pH,3.8,4.6,Pass
+BATCH0139,brix,31.88,degrees Brix,18.0,30.0,Review
+BATCH0139,moisture,74.75,%,55.0,80.0,Pass
+BATCH0140,pH,4.41,pH,3.8,4.6,Pass
+BATCH0140,brix,23.74,degrees Brix,18.0,30.0,Pass
+BATCH0140,moisture,58.31,%,55.0,80.0,Pass
+BATCH0141,pH,3.96,pH,3.8,4.6,Pass
+BATCH0141,brix,27.85,degrees Brix,18.0,30.0,Pass
+BATCH0141,moisture,64.05,%,55.0,80.0,Pass
+BATCH0142,pH,4.1,pH,3.8,4.6,Pass
+BATCH0142,brix,23.5,degrees Brix,18.0,30.0,Pass
+BATCH0142,moisture,62.69,%,55.0,80.0,Pass
+BATCH0143,pH,3.98,pH,3.8,4.6,Pass
+BATCH0143,brix,23.85,degrees Brix,18.0,30.0,Pass
+BATCH0143,moisture,63.54,%,55.0,80.0,Pass
+BATCH0144,pH,4.09,pH,3.8,4.6,Pass
+BATCH0144,brix,21.66,degrees Brix,18.0,30.0,Pass
+BATCH0144,moisture,70.61,%,55.0,80.0,Pass
+BATCH0145,pH,4.2,pH,3.8,4.6,Pass
+BATCH0145,brix,23.46,degrees Brix,18.0,30.0,Pass
+BATCH0145,moisture,70.98,%,55.0,80.0,Pass
+BATCH0146,pH,4.22,pH,3.8,4.6,Pass
+BATCH0146,brix,23.17,degrees Brix,18.0,30.0,Pass
+BATCH0146,moisture,70.35,%,55.0,80.0,Pass
+BATCH0147,pH,4.4,pH,3.8,4.6,Pass
+BATCH0147,brix,23.56,degrees Brix,18.0,30.0,Pass
+BATCH0147,moisture,68.4,%,55.0,80.0,Pass
+BATCH0148,pH,4.08,pH,3.8,4.6,Pass
+BATCH0148,brix,21.42,degrees Brix,18.0,30.0,Pass
+BATCH0148,moisture,71.85,%,55.0,80.0,Pass
+BATCH0149,pH,4.35,pH,3.8,4.6,Pass
+BATCH0149,brix,25.37,degrees Brix,18.0,30.0,Pass
+BATCH0149,moisture,69.4,%,55.0,80.0,Pass
+BATCH0150,pH,4.26,pH,3.8,4.6,Pass
+BATCH0150,brix,26.09,degrees Brix,18.0,30.0,Pass
+BATCH0150,moisture,72.68,%,55.0,80.0,Pass
+BATCH0151,pH,4.45,pH,3.8,4.6,Pass
+BATCH0151,brix,23.7,degrees Brix,18.0,30.0,Pass
+BATCH0151,moisture,74.93,%,55.0,80.0,Pass
+BATCH0152,pH,4.3,pH,3.8,4.6,Pass
+BATCH0152,brix,25.9,degrees Brix,18.0,30.0,Pass
+BATCH0152,moisture,69.41,%,55.0,80.0,Pass
+BATCH0153,pH,4.3,pH,3.8,4.6,Pass
+BATCH0153,brix,21.79,degrees Brix,18.0,30.0,Pass
+BATCH0153,moisture,71.51,%,55.0,80.0,Pass
+BATCH0154,pH,4.88,pH,3.8,4.6,Review
+BATCH0154,brix,22.88,degrees Brix,18.0,30.0,Pass
+BATCH0154,moisture,68.35,%,55.0,80.0,Pass
+BATCH0155,pH,4.15,pH,3.8,4.6,Pass
+BATCH0155,brix,22.54,degrees Brix,18.0,30.0,Pass
+BATCH0155,moisture,75.72,%,55.0,80.0,Pass
+BATCH0156,pH,4.1,pH,3.8,4.6,Pass
+BATCH0156,brix,22.58,degrees Brix,18.0,30.0,Pass
+BATCH0156,moisture,60.06,%,55.0,80.0,Pass
+BATCH0157,pH,4.08,pH,3.8,4.6,Pass
+BATCH0157,brix,18.87,degrees Brix,18.0,30.0,Pass
+BATCH0157,moisture,71.16,%,55.0,80.0,Pass
+BATCH0158,pH,4.87,pH,3.8,4.6,Review
+BATCH0158,brix,22.9,degrees Brix,18.0,30.0,Pass
+BATCH0158,moisture,59.67,%,55.0,80.0,Pass
+BATCH0159,pH,4.45,pH,3.8,4.6,Pass
+BATCH0159,brix,21.82,degrees Brix,18.0,30.0,Pass
+BATCH0159,moisture,74.5,%,55.0,80.0,Pass
+BATCH0160,pH,4.19,pH,3.8,4.6,Pass
+BATCH0160,brix,22.1,degrees Brix,18.0,30.0,Pass
+BATCH0160,moisture,67.11,%,55.0,80.0,Pass
+BATCH0161,pH,4.42,pH,3.8,4.6,Pass
+BATCH0161,brix,23.32,degrees Brix,18.0,30.0,Pass
+BATCH0161,moisture,65.52,%,55.0,80.0,Pass
+BATCH0162,pH,4.21,pH,3.8,4.6,Pass
+BATCH0162,brix,20.18,degrees Brix,18.0,30.0,Pass
+BATCH0162,moisture,69.99,%,55.0,80.0,Pass
+BATCH0163,pH,3.86,pH,3.8,4.6,Pass
+BATCH0163,brix,22.67,degrees Brix,18.0,30.0,Pass
+BATCH0163,moisture,71.8,%,55.0,80.0,Pass
+BATCH0164,pH,4.32,pH,3.8,4.6,Pass
+BATCH0164,brix,25.77,degrees Brix,18.0,30.0,Pass
+BATCH0164,moisture,67.67,%,55.0,80.0,Pass
+BATCH0165,pH,4.51,pH,3.8,4.6,Pass
+BATCH0165,brix,26.77,degrees Brix,18.0,30.0,Pass
+BATCH0165,moisture,70.23,%,55.0,80.0,Pass
+BATCH0166,pH,4.45,pH,3.8,4.6,Pass
+BATCH0166,brix,26.25,degrees Brix,18.0,30.0,Pass
+BATCH0166,moisture,65.8,%,55.0,80.0,Pass
+BATCH0167,pH,3.95,pH,3.8,4.6,Pass
+BATCH0167,brix,25.26,degrees Brix,18.0,30.0,Pass
+BATCH0167,moisture,70.73,%,55.0,80.0,Pass
+BATCH0168,pH,4.49,pH,3.8,4.6,Pass
+BATCH0168,brix,21.19,degrees Brix,18.0,30.0,Pass
+BATCH0168,moisture,63.47,%,55.0,80.0,Pass
+BATCH0169,pH,4.35,pH,3.8,4.6,Pass
+BATCH0169,brix,23.79,degrees Brix,18.0,30.0,Pass
+BATCH0169,moisture,58.57,%,55.0,80.0,Pass
+BATCH0170,pH,4.33,pH,3.8,4.6,Pass
+BATCH0170,brix,18.44,degrees Brix,18.0,30.0,Pass
+BATCH0170,moisture,63.27,%,55.0,80.0,Pass
+BATCH0171,pH,4.55,pH,3.8,4.6,Pass
+BATCH0171,brix,29.47,degrees Brix,18.0,30.0,Pass
+BATCH0171,moisture,61.92,%,55.0,80.0,Pass
+BATCH0172,pH,4.18,pH,3.8,4.6,Pass
+BATCH0172,brix,24.13,degrees Brix,18.0,30.0,Pass
+BATCH0172,moisture,76.91,%,55.0,80.0,Pass
+BATCH0173,pH,4.14,pH,3.8,4.6,Pass
+BATCH0173,brix,22.57,degrees Brix,18.0,30.0,Pass
+BATCH0173,moisture,75.74,%,55.0,80.0,Pass
+BATCH0174,pH,4.17,pH,3.8,4.6,Pass
+BATCH0174,brix,26.17,degrees Brix,18.0,30.0,Pass
+BATCH0174,moisture,60.61,%,55.0,80.0,Pass
+BATCH0175,pH,4.21,pH,3.8,4.6,Pass
+BATCH0175,brix,19.02,degrees Brix,18.0,30.0,Pass
+BATCH0175,moisture,62.72,%,55.0,80.0,Pass
+BATCH0176,pH,4.43,pH,3.8,4.6,Pass
+BATCH0176,brix,23.85,degrees Brix,18.0,30.0,Pass
+BATCH0176,moisture,66.4,%,55.0,80.0,Pass
+BATCH0177,pH,4.09,pH,3.8,4.6,Pass
+BATCH0177,brix,23.34,degrees Brix,18.0,30.0,Pass
+BATCH0177,moisture,69.51,%,55.0,80.0,Pass
+BATCH0178,pH,4.47,pH,3.8,4.6,Pass
+BATCH0178,brix,16.12,degrees Brix,18.0,30.0,Review
+BATCH0178,moisture,63.84,%,55.0,80.0,Pass
+BATCH0179,pH,4.29,pH,3.8,4.6,Pass
+BATCH0179,brix,23.7,degrees Brix,18.0,30.0,Pass
+BATCH0179,moisture,70.02,%,55.0,80.0,Pass
+BATCH0180,pH,4.31,pH,3.8,4.6,Pass
+BATCH0180,brix,23.09,degrees Brix,18.0,30.0,Pass
+BATCH0180,moisture,65.37,%,55.0,80.0,Pass
+BATCH0181,pH,4.2,pH,3.8,4.6,Pass
+BATCH0181,brix,27.45,degrees Brix,18.0,30.0,Pass
+BATCH0181,moisture,64.34,%,55.0,80.0,Pass
+BATCH0182,pH,4.24,pH,3.8,4.6,Pass
+BATCH0182,brix,24.55,degrees Brix,18.0,30.0,Pass
+BATCH0182,moisture,75.8,%,55.0,80.0,Pass
+BATCH0183,pH,4.18,pH,3.8,4.6,Pass
+BATCH0183,brix,26.88,degrees Brix,18.0,30.0,Pass
+BATCH0183,moisture,74.16,%,55.0,80.0,Pass
+BATCH0184,pH,4.24,pH,3.8,4.6,Pass
+BATCH0184,brix,23.37,degrees Brix,18.0,30.0,Pass
+BATCH0184,moisture,66.35,%,55.0,80.0,Pass
+BATCH0185,pH,4.19,pH,3.8,4.6,Pass
+BATCH0185,brix,26.56,degrees Brix,18.0,30.0,Pass
+BATCH0185,moisture,69.16,%,55.0,80.0,Pass
+BATCH0186,pH,4.3,pH,3.8,4.6,Pass
+BATCH0186,brix,20.62,degrees Brix,18.0,30.0,Pass
+BATCH0186,moisture,63.16,%,55.0,80.0,Pass
+BATCH0187,pH,4.72,pH,3.8,4.6,Review
+BATCH0187,brix,23.47,degrees Brix,18.0,30.0,Pass
+BATCH0187,moisture,64.13,%,55.0,80.0,Pass
+BATCH0188,pH,4.56,pH,3.8,4.6,Pass
+BATCH0188,brix,24.85,degrees Brix,18.0,30.0,Pass
+BATCH0188,moisture,70.89,%,55.0,80.0,Pass
+BATCH0189,pH,4.22,pH,3.8,4.6,Pass
+BATCH0189,brix,23.04,degrees Brix,18.0,30.0,Pass
+BATCH0189,moisture,67.15,%,55.0,80.0,Pass
+BATCH0190,pH,3.95,pH,3.8,4.6,Pass
+BATCH0190,brix,23.74,degrees Brix,18.0,30.0,Pass
+BATCH0190,moisture,69.48,%,55.0,80.0,Pass
+BATCH0191,pH,4.66,pH,3.8,4.6,Review
+BATCH0191,brix,24.26,degrees Brix,18.0,30.0,Pass
+BATCH0191,moisture,56.33,%,55.0,80.0,Pass
+BATCH0192,pH,4.23,pH,3.8,4.6,Pass
+BATCH0192,brix,32.22,degrees Brix,18.0,30.0,Review
+BATCH0192,moisture,72.33,%,55.0,80.0,Pass
+BATCH0193,pH,4.07,pH,3.8,4.6,Pass
+BATCH0193,brix,25.77,degrees Brix,18.0,30.0,Pass
+BATCH0193,moisture,64.29,%,55.0,80.0,Pass
+BATCH0194,pH,3.95,pH,3.8,4.6,Pass
+BATCH0194,brix,22.95,degrees Brix,18.0,30.0,Pass
+BATCH0194,moisture,68.46,%,55.0,80.0,Pass
+BATCH0195,pH,3.84,pH,3.8,4.6,Pass
+BATCH0195,brix,20.55,degrees Brix,18.0,30.0,Pass
+BATCH0195,moisture,68.05,%,55.0,80.0,Pass
+BATCH0196,pH,4.16,pH,3.8,4.6,Pass
+BATCH0196,brix,25.18,degrees Brix,18.0,30.0,Pass
+BATCH0196,moisture,61.93,%,55.0,80.0,Pass
+BATCH0197,pH,4.41,pH,3.8,4.6,Pass
+BATCH0197,brix,20.45,degrees Brix,18.0,30.0,Pass
+BATCH0197,moisture,76.21,%,55.0,80.0,Pass
+BATCH0198,pH,3.87,pH,3.8,4.6,Pass
+BATCH0198,brix,20.72,degrees Brix,18.0,30.0,Pass
+BATCH0198,moisture,70.09,%,55.0,80.0,Pass
+BATCH0199,pH,4.62,pH,3.8,4.6,Review
+BATCH0199,brix,24.95,degrees Brix,18.0,30.0,Pass
+BATCH0199,moisture,70.81,%,55.0,80.0,Pass
+BATCH0200,pH,4.25,pH,3.8,4.6,Pass
+BATCH0200,brix,20.92,degrees Brix,18.0,30.0,Pass
+BATCH0200,moisture,65.55,%,55.0,80.0,Pass
+BATCH0201,pH,3.98,pH,3.8,4.6,Pass
+BATCH0201,brix,20.16,degrees Brix,18.0,30.0,Pass
+BATCH0201,moisture,70.01,%,55.0,80.0,Pass
+BATCH0202,pH,4.0,pH,3.8,4.6,Pass
+BATCH0202,brix,24.96,degrees Brix,18.0,30.0,Pass
+BATCH0202,moisture,61.49,%,55.0,80.0,Pass
+BATCH0203,pH,4.32,pH,3.8,4.6,Pass
+BATCH0203,brix,22.53,degrees Brix,18.0,30.0,Pass
+BATCH0203,moisture,75.03,%,55.0,80.0,Pass
+BATCH0204,pH,4.32,pH,3.8,4.6,Pass
+BATCH0204,brix,27.71,degrees Brix,18.0,30.0,Pass
+BATCH0204,moisture,64.22,%,55.0,80.0,Pass
+BATCH0205,pH,4.26,pH,3.8,4.6,Pass
+BATCH0205,brix,21.06,degrees Brix,18.0,30.0,Pass
+BATCH0205,moisture,65.93,%,55.0,80.0,Pass
+BATCH0206,pH,4.19,pH,3.8,4.6,Pass
+BATCH0206,brix,21.82,degrees Brix,18.0,30.0,Pass
+BATCH0206,moisture,61.92,%,55.0,80.0,Pass
+BATCH0207,pH,3.94,pH,3.8,4.6,Pass
+BATCH0207,brix,16.98,degrees Brix,18.0,30.0,Review
+BATCH0207,moisture,62.72,%,55.0,80.0,Pass
+BATCH0208,pH,4.39,pH,3.8,4.6,Pass
+BATCH0208,brix,19.2,degrees Brix,18.0,30.0,Pass
+BATCH0208,moisture,61.16,%,55.0,80.0,Pass
+BATCH0209,pH,4.64,pH,3.8,4.6,Review
+BATCH0209,brix,22.09,degrees Brix,18.0,30.0,Pass
+BATCH0209,moisture,69.61,%,55.0,80.0,Pass
+BATCH0210,pH,4.39,pH,3.8,4.6,Pass
+BATCH0210,brix,25.99,degrees Brix,18.0,30.0,Pass
+BATCH0210,moisture,60.39,%,55.0,80.0,Pass
+BATCH0211,pH,4.2,pH,3.8,4.6,Pass
+BATCH0211,brix,19.15,degrees Brix,18.0,30.0,Pass
+BATCH0211,moisture,80.23,%,55.0,80.0,Review
+BATCH0212,pH,3.9,pH,3.8,4.6,Pass
+BATCH0212,brix,20.86,degrees Brix,18.0,30.0,Pass
+BATCH0212,moisture,62.8,%,55.0,80.0,Pass
+BATCH0213,pH,3.92,pH,3.8,4.6,Pass
+BATCH0213,brix,28.06,degrees Brix,18.0,30.0,Pass
+BATCH0213,moisture,80.11,%,55.0,80.0,Review
+BATCH0214,pH,4.15,pH,3.8,4.6,Pass
+BATCH0214,brix,20.04,degrees Brix,18.0,30.0,Pass
+BATCH0214,moisture,56.82,%,55.0,80.0,Pass
+BATCH0215,pH,4.2,pH,3.8,4.6,Pass
+BATCH0215,brix,23.05,degrees Brix,18.0,30.0,Pass
+BATCH0215,moisture,64.74,%,55.0,80.0,Pass
+BATCH0216,pH,4.3,pH,3.8,4.6,Pass
+BATCH0216,brix,25.19,degrees Brix,18.0,30.0,Pass
+BATCH0216,moisture,69.62,%,55.0,80.0,Pass
+BATCH0217,pH,4.18,pH,3.8,4.6,Pass
+BATCH0217,brix,20.7,degrees Brix,18.0,30.0,Pass
+BATCH0217,moisture,71.33,%,55.0,80.0,Pass
+BATCH0218,pH,4.25,pH,3.8,4.6,Pass
+BATCH0218,brix,26.67,degrees Brix,18.0,30.0,Pass
+BATCH0218,moisture,71.95,%,55.0,80.0,Pass
+BATCH0219,pH,3.94,pH,3.8,4.6,Pass
+BATCH0219,brix,19.7,degrees Brix,18.0,30.0,Pass
+BATCH0219,moisture,64.22,%,55.0,80.0,Pass
+BATCH0220,pH,4.02,pH,3.8,4.6,Pass
+BATCH0220,brix,26.27,degrees Brix,18.0,30.0,Pass
+BATCH0220,moisture,69.76,%,55.0,80.0,Pass
+BATCH0221,pH,4.49,pH,3.8,4.6,Pass
+BATCH0221,brix,25.19,degrees Brix,18.0,30.0,Pass
+BATCH0221,moisture,69.04,%,55.0,80.0,Pass
+BATCH0222,pH,4.51,pH,3.8,4.6,Pass
+BATCH0222,brix,25.41,degrees Brix,18.0,30.0,Pass
+BATCH0222,moisture,68.34,%,55.0,80.0,Pass
+BATCH0223,pH,4.58,pH,3.8,4.6,Pass
+BATCH0223,brix,24.35,degrees Brix,18.0,30.0,Pass
+BATCH0223,moisture,66.48,%,55.0,80.0,Pass
+BATCH0224,pH,4.07,pH,3.8,4.6,Pass
+BATCH0224,brix,26.11,degrees Brix,18.0,30.0,Pass
+BATCH0224,moisture,74.19,%,55.0,80.0,Pass
+BATCH0225,pH,4.24,pH,3.8,4.6,Pass
+BATCH0225,brix,27.92,degrees Brix,18.0,30.0,Pass
+BATCH0225,moisture,58.15,%,55.0,80.0,Pass
+BATCH0226,pH,4.24,pH,3.8,4.6,Pass
+BATCH0226,brix,23.88,degrees Brix,18.0,30.0,Pass
+BATCH0226,moisture,64.37,%,55.0,80.0,Pass
+BATCH0227,pH,4.77,pH,3.8,4.6,Review
+BATCH0227,brix,23.8,degrees Brix,18.0,30.0,Pass
+BATCH0227,moisture,65.96,%,55.0,80.0,Pass
+BATCH0228,pH,4.26,pH,3.8,4.6,Pass
+BATCH0228,brix,17.99,degrees Brix,18.0,30.0,Review
+BATCH0228,moisture,64.2,%,55.0,80.0,Pass
+BATCH0229,pH,4.47,pH,3.8,4.6,Pass
+BATCH0229,brix,22.11,degrees Brix,18.0,30.0,Pass
+BATCH0229,moisture,63.86,%,55.0,80.0,Pass
+BATCH0230,pH,4.54,pH,3.8,4.6,Pass
+BATCH0230,brix,28.02,degrees Brix,18.0,30.0,Pass
+BATCH0230,moisture,70.58,%,55.0,80.0,Pass
+BATCH0231,pH,4.15,pH,3.8,4.6,Pass
+BATCH0231,brix,23.28,degrees Brix,18.0,30.0,Pass
+BATCH0231,moisture,63.98,%,55.0,80.0,Pass
+BATCH0232,pH,4.03,pH,3.8,4.6,Pass
+BATCH0232,brix,20.87,degrees Brix,18.0,30.0,Pass
+BATCH0232,moisture,64.91,%,55.0,80.0,Pass
+BATCH0233,pH,4.02,pH,3.8,4.6,Pass
+BATCH0233,brix,19.31,degrees Brix,18.0,30.0,Pass
+BATCH0233,moisture,69.1,%,55.0,80.0,Pass
+BATCH0234,pH,4.3,pH,3.8,4.6,Pass
+BATCH0234,brix,29.1,degrees Brix,18.0,30.0,Pass
+BATCH0234,moisture,64.66,%,55.0,80.0,Pass
+BATCH0235,pH,4.32,pH,3.8,4.6,Pass
+BATCH0235,brix,24.94,degrees Brix,18.0,30.0,Pass
+BATCH0235,moisture,66.73,%,55.0,80.0,Pass
+BATCH0236,pH,4.41,pH,3.8,4.6,Pass
+BATCH0236,brix,26.33,degrees Brix,18.0,30.0,Pass
+BATCH0236,moisture,69.64,%,55.0,80.0,Pass
+BATCH0237,pH,4.19,pH,3.8,4.6,Pass
+BATCH0237,brix,22.93,degrees Brix,18.0,30.0,Pass
+BATCH0237,moisture,61.16,%,55.0,80.0,Pass
+BATCH0238,pH,4.07,pH,3.8,4.6,Pass
+BATCH0238,brix,22.13,degrees Brix,18.0,30.0,Pass
+BATCH0238,moisture,62.38,%,55.0,80.0,Pass
+BATCH0239,pH,4.35,pH,3.8,4.6,Pass
+BATCH0239,brix,27.59,degrees Brix,18.0,30.0,Pass
+BATCH0239,moisture,63.46,%,55.0,80.0,Pass
+BATCH0240,pH,4.31,pH,3.8,4.6,Pass
+BATCH0240,brix,20.9,degrees Brix,18.0,30.0,Pass
+BATCH0240,moisture,66.48,%,55.0,80.0,Pass
+BATCH0241,pH,4.1,pH,3.8,4.6,Pass
+BATCH0241,brix,25.81,degrees Brix,18.0,30.0,Pass
+BATCH0241,moisture,64.61,%,55.0,80.0,Pass
+BATCH0242,pH,4.47,pH,3.8,4.6,Pass
+BATCH0242,brix,23.26,degrees Brix,18.0,30.0,Pass
+BATCH0242,moisture,64.75,%,55.0,80.0,Pass
+BATCH0243,pH,3.97,pH,3.8,4.6,Pass
+BATCH0243,brix,24.76,degrees Brix,18.0,30.0,Pass
+BATCH0243,moisture,72.48,%,55.0,80.0,Pass
+BATCH0244,pH,4.31,pH,3.8,4.6,Pass
+BATCH0244,brix,30.72,degrees Brix,18.0,30.0,Review
+BATCH0244,moisture,75.15,%,55.0,80.0,Pass
+BATCH0245,pH,4.18,pH,3.8,4.6,Pass
+BATCH0245,brix,23.05,degrees Brix,18.0,30.0,Pass
+BATCH0245,moisture,70.35,%,55.0,80.0,Pass
+BATCH0246,pH,4.07,pH,3.8,4.6,Pass
+BATCH0246,brix,27.5,degrees Brix,18.0,30.0,Pass
+BATCH0246,moisture,69.81,%,55.0,80.0,Pass
+BATCH0247,pH,4.31,pH,3.8,4.6,Pass
+BATCH0247,brix,26.06,degrees Brix,18.0,30.0,Pass
+BATCH0247,moisture,76.61,%,55.0,80.0,Pass
+BATCH0248,pH,4.29,pH,3.8,4.6,Pass
+BATCH0248,brix,23.66,degrees Brix,18.0,30.0,Pass
+BATCH0248,moisture,75.54,%,55.0,80.0,Pass
+BATCH0249,pH,4.46,pH,3.8,4.6,Pass
+BATCH0249,brix,23.04,degrees Brix,18.0,30.0,Pass
+BATCH0249,moisture,68.03,%,55.0,80.0,Pass
+BATCH0250,pH,4.29,pH,3.8,4.6,Pass
+BATCH0250,brix,25.09,degrees Brix,18.0,30.0,Pass
+BATCH0250,moisture,61.22,%,55.0,80.0,Pass
+BATCH0251,pH,3.91,pH,3.8,4.6,Pass
+BATCH0251,brix,21.34,degrees Brix,18.0,30.0,Pass
+BATCH0251,moisture,63.18,%,55.0,80.0,Pass
+BATCH0252,pH,4.11,pH,3.8,4.6,Pass
+BATCH0252,brix,25.9,degrees Brix,18.0,30.0,Pass
+BATCH0252,moisture,67.16,%,55.0,80.0,Pass
+BATCH0253,pH,4.29,pH,3.8,4.6,Pass
+BATCH0253,brix,20.33,degrees Brix,18.0,30.0,Pass
+BATCH0253,moisture,65.69,%,55.0,80.0,Pass
+BATCH0254,pH,4.38,pH,3.8,4.6,Pass
+BATCH0254,brix,25.78,degrees Brix,18.0,30.0,Pass
+BATCH0254,moisture,64.38,%,55.0,80.0,Pass
+BATCH0255,pH,4.29,pH,3.8,4.6,Pass
+BATCH0255,brix,30.6,degrees Brix,18.0,30.0,Review
+BATCH0255,moisture,67.91,%,55.0,80.0,Pass
+BATCH0256,pH,4.1,pH,3.8,4.6,Pass
+BATCH0256,brix,23.48,degrees Brix,18.0,30.0,Pass
+BATCH0256,moisture,68.46,%,55.0,80.0,Pass
+BATCH0257,pH,4.22,pH,3.8,4.6,Pass
+BATCH0257,brix,23.91,degrees Brix,18.0,30.0,Pass
+BATCH0257,moisture,60.78,%,55.0,80.0,Pass
+BATCH0258,pH,4.04,pH,3.8,4.6,Pass
+BATCH0258,brix,23.55,degrees Brix,18.0,30.0,Pass
+BATCH0258,moisture,67.17,%,55.0,80.0,Pass
+BATCH0259,pH,4.13,pH,3.8,4.6,Pass
+BATCH0259,brix,23.47,degrees Brix,18.0,30.0,Pass
+BATCH0259,moisture,68.31,%,55.0,80.0,Pass
+BATCH0260,pH,4.45,pH,3.8,4.6,Pass
+BATCH0260,brix,23.7,degrees Brix,18.0,30.0,Pass
+BATCH0260,moisture,70.0,%,55.0,80.0,Pass
+BATCH0261,pH,4.13,pH,3.8,4.6,Pass
+BATCH0261,brix,25.72,degrees Brix,18.0,30.0,Pass
+BATCH0261,moisture,69.88,%,55.0,80.0,Pass
+BATCH0262,pH,4.44,pH,3.8,4.6,Pass
+BATCH0262,brix,26.14,degrees Brix,18.0,30.0,Pass
+BATCH0262,moisture,70.94,%,55.0,80.0,Pass
+BATCH0263,pH,4.23,pH,3.8,4.6,Pass
+BATCH0263,brix,24.73,degrees Brix,18.0,30.0,Pass
+BATCH0263,moisture,73.32,%,55.0,80.0,Pass
+BATCH0264,pH,4.11,pH,3.8,4.6,Pass
+BATCH0264,brix,22.11,degrees Brix,18.0,30.0,Pass
+BATCH0264,moisture,68.91,%,55.0,80.0,Pass
+BATCH0265,pH,4.34,pH,3.8,4.6,Pass
+BATCH0265,brix,21.53,degrees Brix,18.0,30.0,Pass
+BATCH0265,moisture,67.63,%,55.0,80.0,Pass
+BATCH0266,pH,4.23,pH,3.8,4.6,Pass
+BATCH0266,brix,17.35,degrees Brix,18.0,30.0,Review
+BATCH0266,moisture,66.9,%,55.0,80.0,Pass
+BATCH0267,pH,4.22,pH,3.8,4.6,Pass
+BATCH0267,brix,23.52,degrees Brix,18.0,30.0,Pass
+BATCH0267,moisture,75.08,%,55.0,80.0,Pass
+BATCH0268,pH,3.98,pH,3.8,4.6,Pass
+BATCH0268,brix,21.53,degrees Brix,18.0,30.0,Pass
+BATCH0268,moisture,54.94,%,55.0,80.0,Review
+BATCH0269,pH,4.14,pH,3.8,4.6,Pass
+BATCH0269,brix,22.81,degrees Brix,18.0,30.0,Pass
+BATCH0269,moisture,65.45,%,55.0,80.0,Pass
+BATCH0270,pH,4.49,pH,3.8,4.6,Pass
+BATCH0270,brix,26.58,degrees Brix,18.0,30.0,Pass
+BATCH0270,moisture,68.39,%,55.0,80.0,Pass
+BATCH0271,pH,4.17,pH,3.8,4.6,Pass
+BATCH0271,brix,27.08,degrees Brix,18.0,30.0,Pass
+BATCH0271,moisture,67.9,%,55.0,80.0,Pass
+BATCH0272,pH,4.07,pH,3.8,4.6,Pass
+BATCH0272,brix,18.85,degrees Brix,18.0,30.0,Pass
+BATCH0272,moisture,65.79,%,55.0,80.0,Pass
+BATCH0273,pH,4.42,pH,3.8,4.6,Pass
+BATCH0273,brix,30.83,degrees Brix,18.0,30.0,Review
+BATCH0273,moisture,68.31,%,55.0,80.0,Pass
+BATCH0274,pH,4.08,pH,3.8,4.6,Pass
+BATCH0274,brix,20.45,degrees Brix,18.0,30.0,Pass
+BATCH0274,moisture,70.76,%,55.0,80.0,Pass
+BATCH0275,pH,3.86,pH,3.8,4.6,Pass
+BATCH0275,brix,25.65,degrees Brix,18.0,30.0,Pass
+BATCH0275,moisture,72.09,%,55.0,80.0,Pass
+BATCH0276,pH,4.35,pH,3.8,4.6,Pass
+BATCH0276,brix,23.34,degrees Brix,18.0,30.0,Pass
+BATCH0276,moisture,70.82,%,55.0,80.0,Pass
+BATCH0277,pH,4.29,pH,3.8,4.6,Pass
+BATCH0277,brix,21.67,degrees Brix,18.0,30.0,Pass
+BATCH0277,moisture,77.25,%,55.0,80.0,Pass
+BATCH0278,pH,4.17,pH,3.8,4.6,Pass
+BATCH0278,brix,26.33,degrees Brix,18.0,30.0,Pass
+BATCH0278,moisture,55.91,%,55.0,80.0,Pass
+BATCH0279,pH,4.53,pH,3.8,4.6,Pass
+BATCH0279,brix,28.41,degrees Brix,18.0,30.0,Pass
+BATCH0279,moisture,68.15,%,55.0,80.0,Pass
+BATCH0280,pH,4.37,pH,3.8,4.6,Pass
+BATCH0280,brix,25.68,degrees Brix,18.0,30.0,Pass
+BATCH0280,moisture,64.79,%,55.0,80.0,Pass
+BATCH0281,pH,4.37,pH,3.8,4.6,Pass
+BATCH0281,brix,21.57,degrees Brix,18.0,30.0,Pass
+BATCH0281,moisture,64.96,%,55.0,80.0,Pass
+BATCH0282,pH,4.5,pH,3.8,4.6,Pass
+BATCH0282,brix,26.92,degrees Brix,18.0,30.0,Pass
+BATCH0282,moisture,64.47,%,55.0,80.0,Pass
+BATCH0283,pH,4.09,pH,3.8,4.6,Pass
+BATCH0283,brix,22.06,degrees Brix,18.0,30.0,Pass
+BATCH0283,moisture,71.66,%,55.0,80.0,Pass
+BATCH0284,pH,4.03,pH,3.8,4.6,Pass
+BATCH0284,brix,25.07,degrees Brix,18.0,30.0,Pass
+BATCH0284,moisture,71.73,%,55.0,80.0,Pass
+BATCH0285,pH,4.23,pH,3.8,4.6,Pass
+BATCH0285,brix,27.03,degrees Brix,18.0,30.0,Pass
+BATCH0285,moisture,66.48,%,55.0,80.0,Pass
+BATCH0286,pH,4.2,pH,3.8,4.6,Pass
+BATCH0286,brix,21.07,degrees Brix,18.0,30.0,Pass
+BATCH0286,moisture,73.09,%,55.0,80.0,Pass
+BATCH0287,pH,4.08,pH,3.8,4.6,Pass
+BATCH0287,brix,25.05,degrees Brix,18.0,30.0,Pass
+BATCH0287,moisture,67.64,%,55.0,80.0,Pass
+BATCH0288,pH,4.02,pH,3.8,4.6,Pass
+BATCH0288,brix,22.17,degrees Brix,18.0,30.0,Pass
+BATCH0288,moisture,74.91,%,55.0,80.0,Pass
+BATCH0289,pH,4.29,pH,3.8,4.6,Pass
+BATCH0289,brix,20.97,degrees Brix,18.0,30.0,Pass
+BATCH0289,moisture,69.53,%,55.0,80.0,Pass
+BATCH0290,pH,4.22,pH,3.8,4.6,Pass
+BATCH0290,brix,34.36,degrees Brix,18.0,30.0,Review
+BATCH0290,moisture,69.43,%,55.0,80.0,Pass
+BATCH0291,pH,4.17,pH,3.8,4.6,Pass
+BATCH0291,brix,28.26,degrees Brix,18.0,30.0,Pass
+BATCH0291,moisture,58.79,%,55.0,80.0,Pass
+BATCH0292,pH,4.27,pH,3.8,4.6,Pass
+BATCH0292,brix,29.98,degrees Brix,18.0,30.0,Pass
+BATCH0292,moisture,67.42,%,55.0,80.0,Pass
+BATCH0293,pH,3.87,pH,3.8,4.6,Pass
+BATCH0293,brix,22.81,degrees Brix,18.0,30.0,Pass
+BATCH0293,moisture,75.27,%,55.0,80.0,Pass
+BATCH0294,pH,4.33,pH,3.8,4.6,Pass
+BATCH0294,brix,21.48,degrees Brix,18.0,30.0,Pass
+BATCH0294,moisture,64.57,%,55.0,80.0,Pass
+BATCH0295,pH,4.13,pH,3.8,4.6,Pass
+BATCH0295,brix,25.08,degrees Brix,18.0,30.0,Pass
+BATCH0295,moisture,74.69,%,55.0,80.0,Pass
+BATCH0296,pH,4.48,pH,3.8,4.6,Pass
+BATCH0296,brix,25.37,degrees Brix,18.0,30.0,Pass
+BATCH0296,moisture,61.34,%,55.0,80.0,Pass
+BATCH0297,pH,3.96,pH,3.8,4.6,Pass
+BATCH0297,brix,25.6,degrees Brix,18.0,30.0,Pass
+BATCH0297,moisture,61.27,%,55.0,80.0,Pass
+BATCH0298,pH,4.2,pH,3.8,4.6,Pass
+BATCH0298,brix,24.91,degrees Brix,18.0,30.0,Pass
+BATCH0298,moisture,62.31,%,55.0,80.0,Pass
+BATCH0299,pH,4.02,pH,3.8,4.6,Pass
+BATCH0299,brix,23.72,degrees Brix,18.0,30.0,Pass
+BATCH0299,moisture,70.52,%,55.0,80.0,Pass
+BATCH0300,pH,4.48,pH,3.8,4.6,Pass
+BATCH0300,brix,25.82,degrees Brix,18.0,30.0,Pass
+BATCH0300,moisture,68.37,%,55.0,80.0,Pass
